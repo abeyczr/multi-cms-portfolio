@@ -1,4 +1,4 @@
-## cms-multi-portfolio
+## CMS PORTFOLIO
 ## Getting Started with CMS PORTFOLIO
 ## Generated with [RadSystems Studio v8.7.0](https://radsystems.io)
 
